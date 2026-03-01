@@ -10,16 +10,16 @@ public class StatsServiceTest {
     @Test
     public void shouldCountAllSales() {
         StatsService service = new StatsService();
-        int expected = 180;
-        int actual = service.getAllSales(sales);
+        long expected = 180;
+        long actual = service.getAllSales(sales);
         Assertions.assertEquals(expected, actual);
     }
 
     @Test
     public void shouldCountAverageSalesAmount() {
         StatsService service = new StatsService();
-        int expected = 15;
-        int actual = service.getAverageSalesAmount(sales);
+        long expected = 15;
+        long actual = service.getAverageSalesAmount(sales);
         Assertions.assertEquals(expected, actual);
     }
 
